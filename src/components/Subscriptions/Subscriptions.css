@@ -35,3 +35,38 @@
 .grid-c5 .grid-item-r span {
   font-weight: 600;
 }
+
+/* Modal styles for adding subscription */
+.subscriptions-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.subscriptions-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+.subscriptions-modal-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 720px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  color: #111;
+}
+.subscriptions-modal-content h3 { margin-top: 0 }
+.subscriptions-form { display: grid; gap: 12px }
+.subscriptions-form label { display: flex; flex-direction: column; font-weight: 600 }
+.subscriptions-form input { padding: 8px 10px; border-radius: 6px; border: 1px solid #ddd }
+.subscriptions-modal .modal-close { position: absolute; right: 12px; top: 12px; background: transparent; border: none; font-size: 22px; cursor: pointer }
+.subscriptions-modal .form-actions { display:flex; justify-content:flex-end; gap:8px; margin-top:8px }
+.subscriptions-modal .form-actions button { padding: 8px 12px; border-radius:6px; border: none; cursor: pointer }
+.subscriptions-modal .form-actions button[type="submit"] { background: #0b74ff; color: #fff }
+.subscriptions-modal .form-actions button[type="button"] { background: #e6e6e6 }

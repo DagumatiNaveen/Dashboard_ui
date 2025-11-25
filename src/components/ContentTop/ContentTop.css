@@ -31,3 +31,13 @@
   display: flex;
   align-items: center;
 }
+
+/* Search UI */
+.search-wrapper { position: relative; display: inline-block }
+.search-pop { position: absolute; right: 0; top: 42px; width: 320px; z-index: 1500 }
+.search-input { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid #ddd; }
+.search-results { margin: 8px 0 0 0; padding: 0; list-style: none; background: #fff; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.12); max-height: 300px; overflow: auto }
+.search-item { padding: 8px 10px; cursor: pointer; border-bottom: 1px solid #eee }
+.search-item:hover { background: #f4f6fb }
+.search-item strong { margin-right: 8px; font-weight:600 }
+.search-noresults { margin-top: 8px; padding: 8px 10px; background: #fff; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); color:#666 }

@@ -61,3 +61,69 @@
     grid-column-end: 3;
   }
 }
+
+/* AddCardModal styles (alignment + spacing) */
+.cards-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cards-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+.cards-modal-content {
+  position: relative;
+  z-index: 1;
+  width: 92%;
+  max-width: 520px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 22px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.28);
+  display: flex;
+  flex-direction: column;
+}
+.cards-modal h3 { margin: 0 0 12px 0; font-size: 20px; color: #222 }
+.cards-modal .modal-close {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  line-height: 1;
+}
+.cards-form { display: grid; gap: 12px; }
+.cards-form label { display:flex; flex-direction:column; font-weight:600; font-size:14px; color:#333 }
+.cards-form input { padding:10px 12px; border-radius:8px; border:1px solid #e6e6e6; width:100%; box-sizing:border-box }
+.cards-form .row { display:flex; gap:12px }
+.cards-form .col { flex:1 }
+.cards-form .form-actions { display:flex; justify-content:flex-end; gap:8px; margin-top:6px }
+.cards-form .form-actions button { padding:8px 12px; border-radius:6px; border:none; cursor:pointer }
+.cards-form .form-actions button[type="submit"] { background:#0b74ff; color:#fff }
+.cards-form .form-actions button[type="button"] { background:#f0f0f0 }
+
+@media (max-width: 480px) {
+  .cards-modal-content { padding: 16px; width: 96%; }
+}
+
+/* card list items */
+.card-item {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 12px;
+  border-radius:8px;
+  background: rgba(255,255,255,0.03);
+  margin-bottom:10px;
+}
+.card-number { display:flex; flex-direction:column }
+.card-last4 { font-weight:700; margin-left:6px }
+.card-expiry { font-size:12px; margin-top:4px }
+.card-balance { font-weight:600; color:var(--clr-white) }

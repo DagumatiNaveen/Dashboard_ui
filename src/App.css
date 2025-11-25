@@ -74,6 +74,11 @@ button {
   min-height: 100vh;
 }
 
+.app-content {
+  flex: 1 1 auto;
+  padding: 28px;
+}
+
 /* commons */
 .lg-value {
   font-size: 24px;

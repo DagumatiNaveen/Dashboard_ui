@@ -35,6 +35,13 @@ export const transactions = [
         image: personsImgs.person_two,
         date: "23/08/25",
         amount: 30000
+    },
+    {
+        id: 14, 
+        name: "Naveen Smith",
+        image: personsImgs.DSC_0005,
+        date: "23/09/10",
+        amount: 15000
     }
 ];
 

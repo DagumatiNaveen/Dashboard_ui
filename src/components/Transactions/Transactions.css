@@ -38,3 +38,24 @@
 .grid-c2 .grid-item-r span {
   font-weight: 500;
 }
+
+/* Modal styles for AddTransactionModal */
+.tx-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tx-modal-backdrop { position:absolute; inset:0; background: rgba(0,0,0,0.5); }
+.tx-modal-content { position:relative; z-index:1; width:92%; max-width:480px; background:#fff; border-radius:10px; padding:20px; box-shadow:0 12px 40px rgba(0,0,0,0.28);} 
+.tx-modal h3 { margin:0 0 12px 0 }
+.tx-modal-close{ position:absolute; right:12px; top:10px; background:transparent; border:none; font-size:20px; cursor:pointer }
+.tx-form { display:grid; gap:10px }
+.tx-form label { display:flex; flex-direction:column; font-weight:600 }
+.tx-form input { padding:8px 10px; border-radius:6px; border:1px solid #e6e6e6 }
+.tx-actions { display:flex; justify-content:flex-end; gap:8px; margin-top:8px }
+.tx-actions button { padding:8px 12px; border-radius:6px; border:none; cursor:pointer }
+.tx-actions button[type="submit"] { background:#0b74ff; color:#fff }
+.tx-actions button[type="button"] { background:#eee }
